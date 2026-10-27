@@ -1,7 +1,7 @@
 import time
 from machine import Pin
 
-# Placeholders: replace with your board's real code
+# Placeholders for now
 def read_gamepad():
     """Return dict: stick_x, stick_y (-100..100); dpad_up, dpad_down, btn_b (bool)."""
     raise NotImplementedError
